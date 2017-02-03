@@ -1,7 +1,7 @@
 Welcome to the DarkStar wiki!
 
-Official DarkStar wiki: http://wiki.dspt.info/
+Official DarkStar wiki: https://wiki.dspt.info/
 
-DarkStar Forums: http://forums.dspt.info/
+DarkStar Forums: https://forums.dspt.info/
 
 Come join us on IRC! Network : Rizon | Channel : #darkstarproject
